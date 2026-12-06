@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Abhishek Kumar
+# 👋 Hi, I'm ABHISHEK KUMAR
 
 ### 🚀 Aspiring AI/ML Engineer | C Programmer | Tech Enthusiast
 
